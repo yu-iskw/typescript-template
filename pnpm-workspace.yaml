@@ -1,6 +1,10 @@
 packages:
   - packages/*
 
+# Security: do not set userAgent (or registry/proxy URLs) with ${ENV} placeholders in this file.
+# Untrusted workspace YAML can expand env vars into outbound HTTP headers on install (GHSA-288g-9q44-phgg).
+# Use pnpm >= 11.28.0 (see root package.json packageManager).
+
 # Build scripts: pnpm 11 requires explicit approval for dependencies that run install scripts.
 # Approved for Vite/Vitest toolchain (esbuild native binary, unrs-resolver postinstall).
 allowBuilds:
