@@ -43,12 +43,12 @@
     "knip": "^6.42.1",
     "prettier": "^3.8.1",
     "typescript": "^5.9.3",
-    "vite": "8.1.6",
+    "vite": "8.1.7",
     "vitest": "^4.1.12"
   },
-  "packageManager": "pnpm@11.0.5",
+  "packageManager": "pnpm@11.29.1",
   "engines": {
     "node": ">=24.22.1",
-    "pnpm": ">=11.0.5"
+    "pnpm": ">=11.28.0"
   }
 }
